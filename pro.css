@@ -210,3 +210,12 @@ footer{border-top:4px solid var(--accent)}
 .pdf-dl-btn{width:42px;height:42px;border-radius:12px;background:var(--accent);color:#fff;font-size:17px;box-shadow:0 6px 14px rgba(242,106,27,.3)}
 .pdf-dl-btn:hover{background:var(--blue-main);box-shadow:0 6px 14px rgba(47,87,168,.3)}
 @media(max-width:768px){.featured-post-body{padding:1.5rem}.featured-post-img{min-height:220px}}
+
+/* ===== v4: product photos on homepage category cards ===== */
+.cat-card.has-photo{padding:0;gap:10px}
+.cat-photo{display:block;aspect-ratio:16/10;background:var(--blue-ultra);overflow:hidden;border-bottom:1px solid var(--border-light)}
+.cat-photo img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
+.cat-card:hover .cat-photo img{transform:scale(1.07)}
+.cat-card.has-photo .cat-name{padding:8px 22px 0}
+.cat-card.has-photo .cat-count{padding:0 22px}
+.cat-card.has-photo .cat-arrow{padding:6px 22px 22px}
