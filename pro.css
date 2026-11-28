@@ -162,3 +162,51 @@ footer{border-top:4px solid var(--accent)}
 .blog-card:hover .blog-card-img img,.product-card:hover .product-card-img img{transform:scale(1.06)}
 .page-hero::after{content:'';position:absolute;left:2%;top:50%;width:300px;height:300px;transform:translateY(-50%);background:url(mark-white.png) no-repeat center/contain;opacity:.07;pointer-events:none}
 @media(max-width:768px){section{padding:56px 0}.hero{padding-bottom:76px}}
+
+/* ===== v3: blog + price list pages ===== */
+/* blog */
+.featured-post{border-radius:24px;box-shadow:var(--shadow);transition:box-shadow .3s,transform .3s}
+.featured-post:hover{box-shadow:var(--shadow-lg);transform:translateY(-3px)}
+.featured-post-img{opacity:1!important;aspect-ratio:auto;min-height:320px;height:100%}
+.featured-post-body{padding:2.25rem 1rem 2.25rem 2.5rem}
+.featured-badge{border-radius:999px;background:var(--accent);color:#fff;letter-spacing:0;padding:5px 16px}
+.featured-post-title{font-size:clamp(1.2rem,2.2vw,1.6rem);color:var(--blue-dark);line-height:1.6}
+.featured-post-excerpt{font-size:14.5px;line-height:2}
+.blog-card{border-radius:22px;box-shadow:0 2px 10px rgba(14,36,71,.05)}
+.blog-card:hover{box-shadow:var(--shadow-lg);transform:translateY(-5px)}
+.blog-card-img{aspect-ratio:16/10}
+.blog-cat{display:inline-block;background:var(--blue-pale);color:var(--blue-main);border-radius:999px;padding:3px 13px;letter-spacing:0;margin-bottom:10px}
+.blog-card-title{font-size:17px;font-weight:800;color:var(--blue-dark);line-height:1.7}
+.blog-card-excerpt{font-size:13.5px;line-height:1.95}
+.blog-meta{padding-top:1rem;border-top:1px solid var(--border-light)}
+.read-more{color:var(--accent-dark)}
+.sidebar-box{border-radius:20px;overflow:hidden;box-shadow:0 2px 10px rgba(14,36,71,.05);top:96px}
+.sidebar-title{background:linear-gradient(135deg,var(--blue-mid),var(--blue-dark));font-weight:800}
+.sidebar-nav li:last-child a{border-bottom:0}
+.sidebar-nav li a .count{border-radius:999px}
+.popular-post-num{color:#C3D5F1}
+.popular-post-title a:hover{color:var(--blue-main)}
+.newsletter-box{border-radius:20px;background:radial-gradient(circle at 15% 10%,rgba(108,151,218,.4),transparent 55%),linear-gradient(135deg,var(--blue-main),var(--blue-dark))}
+.newsletter-box input{border-radius:10px}
+
+/* price list */
+.brand-quicknav{top:74px;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.brand-pill{border-radius:999px;padding:8px 18px}
+.brand-pill:hover,.brand-pill.active{box-shadow:0 6px 14px rgba(47,87,168,.25)}
+.brand-section{padding:56px 0;scroll-margin-top:150px}
+.brand-mark{width:62px;height:62px;border-radius:20px;font-size:24px;background:linear-gradient(135deg,var(--blue-mid),var(--blue-dark));box-shadow:0 10px 22px rgba(47,87,168,.28)}
+.brand-heading h2{font-size:clamp(1.25rem,2.4vw,1.6rem);font-weight:900;color:var(--blue-dark)}
+.brand-heading h2::after{content:'';display:block;width:42px;height:4px;border-radius:4px;background:var(--accent);margin-top:8px}
+.desc-placeholder{border:0;border-right:4px solid var(--accent);border-radius:14px;background:var(--blue-ultra);font-style:normal;font-size:14.5px;line-height:2.05;color:var(--mid);padding:1.25rem 1.5rem}
+.pdf-row{border-radius:22px;box-shadow:0 2px 10px rgba(14,36,71,.05)}
+.pdf-row:hover{box-shadow:var(--shadow-lg);transform:translateY(-5px)}
+.pdf-photo{aspect-ratio:16/10}
+.pdf-photo img{transition:transform .5s}
+.pdf-row:hover .pdf-photo img{transform:scale(1.06)}
+.pdf-card{padding:1.1rem 1.25rem;gap:.85rem;border-top:1px solid var(--border-light)}
+.pdf-logo{width:58px;height:58px;border-radius:14px}
+.pdf-icon{border-radius:12px;font-size:15px}
+.pdf-name{font-size:14px;font-weight:800;color:var(--blue-dark)}
+.pdf-dl-btn{width:42px;height:42px;border-radius:12px;background:var(--accent);color:#fff;font-size:17px;box-shadow:0 6px 14px rgba(242,106,27,.3)}
+.pdf-dl-btn:hover{background:var(--blue-main);box-shadow:0 6px 14px rgba(47,87,168,.3)}
+@media(max-width:768px){.featured-post-body{padding:1.5rem}.featured-post-img{min-height:220px}}
