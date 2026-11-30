@@ -274,3 +274,6 @@ footer{border-top:4px solid var(--accent)}
 .faq-item summary:hover{color:var(--blue-main)}
 .article-footer-cta{border-radius:22px}
 .share-row a{border-radius:10px}
+
+.article-body figure.art-fig.sm{max-width:280px;margin-left:auto;margin-right:auto}
+.article-body ol{list-style-type:persian}
