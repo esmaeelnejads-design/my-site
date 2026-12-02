@@ -301,13 +301,9 @@ footer{border-top:4px solid var(--accent)}
 .footer-maps a:hover{background:var(--accent);border-color:var(--accent);color:#fff}
 
 /* ===== v9: no third-party dependencies (works without VPN) ===== */
-@font-face{font-family:'Vazirmatn';src:url('fonts/Vazirmatn-300.woff') format('woff');font-weight:300;font-style:normal;font-display:swap}
-@font-face{font-family:'Vazirmatn';src:url('fonts/Vazirmatn-400.woff') format('woff');font-weight:400;font-style:normal;font-display:swap}
-@font-face{font-family:'Vazirmatn';src:url('fonts/Vazirmatn-500.woff') format('woff');font-weight:500;font-style:normal;font-display:swap}
-@font-face{font-family:'Vazirmatn';src:url('fonts/Vazirmatn-600.woff') format('woff');font-weight:600;font-style:normal;font-display:swap}
-@font-face{font-family:'Vazirmatn';src:url('fonts/Vazirmatn-700.woff') format('woff');font-weight:700;font-style:normal;font-display:swap}
-@font-face{font-family:'Vazirmatn';src:url('fonts/Vazirmatn-800.woff') format('woff');font-weight:800;font-style:normal;font-display:swap}
-@font-face{font-family:'Vazirmatn';src:url('fonts/Vazirmatn-900.woff') format('woff');font-weight:900;font-style:normal;font-display:swap}
+@font-face{font-family:'Vazirmatn';src:url('fonts/Vazirmatn-400.woff') format('woff');font-weight:100 500;font-style:normal;font-display:swap}
+@font-face{font-family:'Vazirmatn';src:url('fonts/Vazirmatn-700.woff') format('woff');font-weight:600 700;font-style:normal;font-display:swap}
+@font-face{font-family:'Vazirmatn';src:url('fonts/Vazirmatn-900.woff') format('woff');font-weight:800 900;font-style:normal;font-display:swap}
 :root{--font:'Vazirmatn','Segoe UI',Tahoma,'Noto Sans Arabic','Noto Naskh Arabic',Arial,sans-serif}
 .map-box{min-height:320px}
 .map-ph{height:100%;min-height:320px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1rem;text-align:center;padding:1.5rem;background:var(--blue-ultra);color:var(--mid);line-height:1.9;font-size:14.5px}
