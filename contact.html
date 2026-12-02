@@ -22,7 +22,6 @@
   ]
 }
 </script>
-<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 <style>
 .contact-layout { display:grid;grid-template-columns:1fr 1.3fr;gap:3rem;align-items:start; }
@@ -60,7 +59,7 @@
 }
 </style>
 <meta name="theme-color" content="#0E2447">
-<link rel="stylesheet" href="pro.css?v=7">
+<link rel="stylesheet" href="pro.css?v=10">
 </head>
 <body>
 
@@ -153,8 +152,8 @@
         </div>
 
         <div class="social-row">
-          <a href="https://instagram.com/savisman.co" target="_blank" class="social-btn" title="اینستاگرام"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg></a>
-          <a href="https://t.me/savisman_co" target="_blank" class="social-btn" title="تلگرام"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9"/></svg></a>
+          <a href="https://www.instagram.com/savisman.co" target="_blank" class="social-btn" title="اینستاگرام"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg></a>
+          <a href="https://t.me/savisman_co" target="_blank" class="social-btn" title="تلگرام"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9"/></svg></a><a href="https://rubika.ir/savisman" target="_blank" rel="noopener" class="social-btn" title="روبیکا" aria-label="روبیکا"><span style="font-weight:900;font-size:15px;font-family:sans-serif;line-height:1">R</span></a>
           <a href="https://wa.me/989026504647" target="_blank" class="social-btn" title="واتساپ"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></a>
         </div>
       </div>
@@ -218,9 +217,11 @@
     </div>
 
     <!-- MAP -->
-    <div class="map-box fade-up visible">
-      <iframe src="https://maps.google.com/maps?q=Savisman,35.7036908,50.9757159&z=16&output=embed" allowfullscreen loading="lazy"></iframe>
+    <div class="map-box fade-up visible" id="mapbox">
+      <div class="map-ph"><p>برای دیدن نقشه‌ی گوگل روی دکمه بزنید. اگر نقشه باز نشد، از دکمه‌های «بلد» و «نشان» زیر استفاده کنید.</p><button type="button" class="btn btn-primary" id="showmap">نمایش نقشه</button></div>
     </div>
+    <script>document.getElementById('showmap').addEventListener('click',function(){document.getElementById('mapbox').innerHTML='<iframe src="https://maps.google.com/maps?q=Savisman,35.7036908,50.9757159&z=16&output=embed" allowfullscreen></iframe>';});</script>
+    <div class="map-links"><span class="map-links-label">مسیریابی با:</span><a class="map-link" href="https://balad.ir/p/3ilBGIKyxpVuf3#15/35.70327/50.97547" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>بلد</a><a class="map-link" href="https://neshan.org/maps/places/7caa72badfb1003a80558b006c939123#c35.704-50.975-20z-0p" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>نشان</a><a class="map-link" href="https://www.google.com/maps/place/Savisman/@35.7036908,50.973141,905m/data=!3m2!1e3!4b1!4m6!3m5!1s0x3f8d93007022aa67:0x4cf695e1f8685e37!8m2!3d35.7036908!4d50.9757159!16s%2Fg%2F11zcn7_n9k" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>گوگل مپ</a></div>
   </div>
 </section>
 
@@ -264,9 +265,15 @@
     <div>
       <div class="footer-title">تماس</div>
       <div class="footer-contact-item"><span class="ic"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span><span>ملارد، بلوار هفت تیر، پلاک ۴۴۶</span></div>
+      <div class="footer-maps"><a href="https://balad.ir/p/3ilBGIKyxpVuf3#15/35.70327/50.97547" target="_blank" rel="noopener">بلد</a><a href="https://neshan.org/maps/places/7caa72badfb1003a80558b006c939123#c35.704-50.975-20z-0p" target="_blank" rel="noopener">نشان</a><a href="https://www.google.com/maps/place/Savisman/@35.7036908,50.973141,905m/data=!3m2!1e3!4b1!4m6!3m5!1s0x3f8d93007022aa67:0x4cf695e1f8685e37!8m2!3d35.7036908!4d50.9757159!16s%2Fg%2F11zcn7_n9k" target="_blank" rel="noopener">گوگل مپ</a></div>
       <div class="footer-contact-item"><span class="ic"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span><span>۰۲۶-۳۶۵۰-۴۶۴۷</span></div>
       <div class="footer-contact-item"><span class="ic"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg></span><span>۰۹۰۲-۶۵۰-۴۶۴۷</span></div>
       <div class="footer-contact-item"><span class="ic"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22 6 12 13 2 6"/></svg></span><span>savisman.co@gmail.com</span></div>
+      <div class="footer-social-row">
+        <a href="https://www.instagram.com/savisman.co" target="_blank" class="footer-social-btn" title="اینستاگرام"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg></a>
+        <a href="https://t.me/savisman_co" target="_blank" class="footer-social-btn" title="تلگرام"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9"/></svg></a><a href="https://rubika.ir/savisman" target="_blank" rel="noopener" class="footer-social-btn" title="روبیکا" aria-label="روبیکا"><span style="font-weight:900;font-size:15px;font-family:sans-serif;line-height:1">R</span></a>
+        <a href="https://wa.me/989026504647" target="_blank" class="footer-social-btn" title="واتساپ"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></a>
+      </div>
     </div>
   </div>
   <div class="footer-bottom"><span>© ۱۴۰۵ ساویسمان. تمام حقوق محفوظ است.</span></div>
