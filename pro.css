@@ -311,3 +311,15 @@ footer{border-top:4px solid var(--accent)}
 
 /* ===== v10: content must never stay hidden on slow connections ===== */
 .fade-up{opacity:1!important;transform:none!important;transition:none!important}
+
+/* ===== v11: brand logo grid ===== */
+.brands-sec{padding:70px 0!important;background:var(--blue-ultra);border-top:1px solid var(--border-light);border-bottom:1px solid var(--border-light)}
+.brands-head{text-align:center;margin-bottom:2rem}
+.brand-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.brand-card{display:flex;flex-direction:column;align-items:center;gap:.45rem;padding:1.3rem 1rem 1.1rem;background:#fff;border:1px solid var(--border-light);border-radius:18px;text-decoration:none;text-align:center;transition:transform .25s,box-shadow .25s,border-color .25s}
+.brand-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:var(--blue-light)}
+.brand-card-logo{height:64px;width:100%;display:flex;align-items:center;justify-content:center}
+.brand-card-logo img{max-height:62px;max-width:86%;width:auto;height:auto;object-fit:contain}
+.brand-card-name{font-weight:800;color:var(--blue-dark);font-size:14px;margin-top:.25rem}
+.brand-card-cat{font-size:12px;color:var(--steel);line-height:1.6}
+@media(max-width:900px){.brand-grid{grid-template-columns:repeat(2,1fr);gap:.75rem}.brand-card{padding:1rem .6rem .9rem}}
