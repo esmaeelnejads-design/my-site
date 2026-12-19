@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تست عکس</title>
+<style>body{font-family:Tahoma,Arial,sans-serif;padding:16px;line-height:2}.b{border:2px solid #999;padding:8px;margin:10px 0;min-height:60px}.bg{height:80px;background:url(1horizontal_logo.png) no-repeat center/contain}img{max-width:260px}</style></head>
+<body>
+<h2>تست نمایش عکس‌ها</h2>
+<p>هر کادر باید یه عکس نشون بده. بنویس کدوم کادرها عکس نداشتن.</p>
+<div class="b"><b>کادر ۱</b> — لوگو، ساده، بدون تنبل‌لود<br><img src="1horizontal_logo.png" alt="کادر ۱ نیومد"></div>
+<div class="b"><b>کادر ۲</b> — لوگو با تنبل‌لود<br><img src="1horizontal_logo.png" loading="lazy" alt="کادر ۲ نیومد"></div>
+<div class="b"><b>کادر ۳</b> — عکس محصول webp<br><img src="product/1.webp?v=2" alt="کادر ۳ نیومد"></div>
+<div class="b"><b>کادر ۴</b> — لوگوی برند webp<br><img src="product/brands/newpipe.webp" alt="کادر ۴ نیومد"></div>
+<div class="b"><b>کادر ۵</b> — عکس jpg قدیمی<br><img src="product/17.jpg" alt="کادر ۵ نیومد"></div>
+<div class="b"><b>کادر ۶</b> — عکس با آدرس کامل<br><img src="https://savisman.com/product/1.webp" alt="کادر ۶ نیومد"></div>
+<div class="b"><b>کادر ۷</b> — عکس از پس‌زمینه‌ی CSS<div class="bg"></div></div>
+<p id="r"></p>
+<script>
+setTimeout(function(){var i=document.images,t=[];for(var k=0;k<i.length;k++){t.push((k+1)+': '+(i[k].complete&&i[k].naturalWidth>0?'OK':'FAIL'))}document.getElementById('r').textContent='نتیجه خودکار (بعد از ۱۰ ثانیه): '+t.join(' | ')},10000);
+</script>
+</body></html>
