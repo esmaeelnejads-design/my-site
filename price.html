@@ -569,20 +569,41 @@ document.querySelectorAll('.pdf-row').forEach(row=>{
 (function(){
   var M=['فروردین','اردیبهشت','خرداد','تیر','مرداد','شهریور','مهر','آبان','آذر','دی','بهمن','اسفند'];
   function fa(n){return String(n).replace(/\d/g,function(d){return '۰۱۲۳۴۵۶۷۸۹'[d];});}
+  function g2j(gy,gm,gd){
+    var gdm=[0,31,59,90,120,151,181,212,243,273,304,334],gy2=(gm>2)?(gy+1):gy;
+    var days=355666+(365*gy)+Math.floor((gy2+3)/4)-Math.floor((gy2+99)/100)+Math.floor((gy2+399)/400)+gd+gdm[gm-1];
+    var jy=-1595+(33*Math.floor(days/12053));days%=12053;
+    jy+=4*Math.floor(days/1461);days%=1461;
+    if(days>365){jy+=Math.floor((days-1)/365);days=(days-1)%365;}
+    var jm=(days<186)?1+Math.floor(days/31):7+Math.floor((days-186)/30);
+    var jd=1+((days<186)?(days%31):((days-186)%30));
+    return [jy,jm,jd];
+  }
   function fmt(e){
     if(typeof e==='string'){
-      try{return new Intl.DateTimeFormat('fa-IR-u-ca-persian',{day:'numeric',month:'long',year:'numeric'}).format(new Date(e+'T12:00:00'));}catch(x){return '';}
+      var p=e.split('-');if(p.length!==3)return '';
+      var j=g2j(parseInt(p[0],10),parseInt(p[1],10),parseInt(p[2],10));
+      return fa(j[2])+' '+M[j[1]-1]+' '+fa(j[0]);
     }
     return (e.d?fa(e.d)+' ':'')+M[e.m-1]+' '+fa(e.y);
   }
-  fetch('dates.json?'+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.json():null;}).then(function(db){
-    if(!db)return;
-    document.querySelectorAll('.pdf-dl-btn').forEach(function(a){
-      var e=db[a.getAttribute('href')],c=a.closest('.pdf-card'),el=c&&c.querySelector('.pdf-meta'),t=e&&fmt(e);
-      if(!t||!el)return;
-      el.textContent='به\u200cروزرسانی: '+t;
-    });
-  }).catch(function(){});
+  function load(cb){
+    var x=new XMLHttpRequest();
+    x.open('GET','dates.json?t='+new Date().getTime(),true);
+    x.onreadystatechange=function(){
+      if(x.readyState!==4)return;
+      if(x.status===200){try{cb(JSON.parse(x.responseText));}catch(err){}}
+    };
+    x.send();
+  }
+  load(function(db){
+    var a=document.querySelectorAll('.pdf-dl-btn');
+    for(var k=0;k<a.length;k++){
+      var e=db[a[k].getAttribute('href')],c=a[k].closest('.pdf-card'),el=c&&c.querySelector('.pdf-meta');
+      if(!e||!el)continue;
+      var t=fmt(e);if(t)el.textContent='به\u200cروزرسانی: '+t;
+    }
+  });
 })();
 </script>
 </body>
